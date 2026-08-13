@@ -1,0 +1,18 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+
+# Terraform lock file
+# Keep .terraform.lock.hcl - it is useful for the project
+
+# Vim temporary files
+*~
+.*.swp
+.*.swo
+.*.un~
+
+# Other Terraform temporary files
+*.tf~
